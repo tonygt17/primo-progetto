@@ -9,8 +9,8 @@ Questo è un progetto di esempio per imparare il flusso di lavoro con Git e GitH
 ## Funzionalità
 
 - Gestione degli utenti
-- Autentificazione sicura
-- Dashboard interrativa
+- Autenticazione sicura
+- Dashboard interattiva
 
 ## Come iniziare
 
